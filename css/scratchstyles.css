@@ -1,0 +1,62 @@
+/* Paragraph styling */
+p {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* Emphasized text */
+.emphasizedText {
+    font-style: italic;
+    color: #0047BA;
+}
+
+/* Page styling */
+body {
+    background-color: #D3D3D3; /* fixed color */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    margin: 20px;
+    border: 5px solid black;
+    padding: 30px;
+}
+
+/* Centered lists */
+.centered-list {
+    text-align: center;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+/* Ordered list */
+ol {
+    list-style-type: decimal;
+    padding-left: 20px;
+}
+
+/* Unordered list */
+ul {
+    list-style-type: disc;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    padding-left: 20px;
+}
+
+/* Spacing for list items */
+ol > li {
+    margin-bottom: 10px;
+}
+
+ul > li {
+    color: #555;
+    font-style: italic;
+}
+
+/* Remove underline everywhere */
+* {
+    text-decoration: none;
+}
+
+/* ONLY links are underlined */
+a {
+    text-decoration: underline;
+}
